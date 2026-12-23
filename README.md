@@ -31,7 +31,7 @@ Middleware for DiGiCo's S21 and S31 consoles. It adds what the desk does not hav
 snapshots and a cue list with fades and one-level undo, macros, channel palettes,
 ganging, personal monitor mixes on phones and in a browser, and links to QLab and
 Go.dot. I wrote a 650-line JUCE prototype by hand in 2021. In 2026 I rewrote it from
-scratch in Rust with Claude, in a few one-week rounds, with a plan, phases and audits. It is due to premiere on 15 December 2026 with
+scratch in Rust with Claude, in a few one-week rounds, with a plan, phases and audits. It has had its premiere on 15 December 2026 with
 [*Coup Fatal*](https://www.comedie.ch/fr/coup-fatal-2026) at the Comédie de Genève.
 
 *445 commits · ~94,000 lines of Rust, plus Kotlin and Swift monitor apps · v0.3.2*
@@ -84,5 +84,4 @@ the operator's own script.
 ---
 
 Line counts measure volume, not value. What counts is what has run in front of an
-audience: WFS-DIY and Choufleur have, S21_HiJack will in December, and Go.dot is on
-its way.
+audience: WFS-DIY, S21_HiJack have, Choufleur and Go.dot are on their way.
